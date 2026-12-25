@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Planificador</title>
+  <meta name="theme-color" content="#1f4fd8">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+  <nav aria-label="Secciones">
+    <a href="#hoy">Hoy</a>
+    <a href="#semana">Semana</a>
+    <a href="#tareas">Tareas</a>
+    <a href="#metas">Metas</a>
+    <a href="#habitos">Hábitos</a>
+    <a href="#mas">Más</a>
+    <button type="button" id="undo" title="Deshacer" aria-label="Deshacer">↶</button>
+  </nav>
+  <div id="timer" hidden>
+    <span aria-live="off"></span>
+    <button type="button" data-timer="save">Terminar</button>
+    <button type="button" data-timer="cancel">Descartar</button>
+  </div>
+  <main id="app"></main>
+  <div id="print"></div>
+  <script type="module" src="js/ui.js"></script>
+</body>
+</html>
